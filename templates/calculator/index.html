@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Рецепт</title>
+</head>
+<body>
+    <h1>Ингредиенты:</h1>
+    {% if recipe %}
+        <ul>
+            {% for ingredient, amount in recipe.items %}
+                <li>{{ ingredient }}: {{ amount }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Рецепт не найден.</p>
+    {% endif %}
+</body>
+</html>
